@@ -4,4 +4,5 @@ marks = {
     "loki": 78
 
 }
-print(marks,type(marks))
+#print(marks,type(marks))
+print(marks["loki"])
