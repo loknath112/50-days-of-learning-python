@@ -5,5 +5,10 @@ marks ={
     0: "lokesh",
 
 }
-print(marks.keys() )
-print(marks.values() )
+#print(marks.keys() )
+#print(marks.values() )
+#marks.update({"lokesh": 100,"nabin": 90})
+
+print(marks)
+
+print(marks.get("lokesh")   )
